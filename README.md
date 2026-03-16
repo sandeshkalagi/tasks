@@ -1,5 +1,5 @@
-# 💫 About Me:
-# Hi 👋 I'm Sandesh Kalagi<br><br>💻 Java Full Stack Developer  <br>🎓 Final Year Computer Science Student (2026)  <br><br>---<br><br>## 🛠 Tech Stack<br>Java • Spring Boot • REST APIs  <br>HTML • CSS • JavaScript   <br>MySQL • Git • GitHub • Postman  <br><br>---<br><br>## 🚀 Featured Project<br><br>### Smart Expense Tracker<br>Full stack web application to manage and visualize daily expenses.<br><br>Tech Stack: Java, Spring Boot, MySQL, HTML, CSS, JavaScript, Chart.js<br><br>Live Demo  <br>https://sandeshkalagi.github.io/smart-expense-tracker/<br><br>---<br><br>## 
+About Me:
+# Hi I'm Sandesh Kalagi<br><br> Java Full Stack Developer  <br>🎓 Final Year Computer Science Student (2026)  <br><br>---<br><br>## 🛠 Tech Stack<br>Java • Spring Boot • REST APIs  <br>HTML • CSS • JavaScript   <br>MySQL • Git • GitHub • Postman  <br><br>---<br><br>## Featured Project<br><br>### Smart Expense Tracker<br>Full stack web application to manage and visualize daily expenses.<br><br>Tech Stack: Java, Spring Boot, MySQL, HTML, CSS, JavaScript, Chart.js<br><br>Live Demo  <br>https://sandeshkalagi.github.io/smart-expense-tracker/<br><br>---<br><br>## 
 
 
 ## 🌐 Socials:
